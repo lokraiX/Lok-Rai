@@ -1,0 +1,6 @@
+{
+  "name": "Glass Titanium Feed",
+  "description": "An automated Instagram-inspired video and photo feed featuring premium Glass-morphic and White Titanium design, powered by Pexels curated media.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
